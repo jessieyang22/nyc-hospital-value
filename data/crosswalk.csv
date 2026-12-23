@@ -1,0 +1,36 @@
+opcert,ccn,hospital,note
+7000001H,330009,BronxCare Hospital Center,2 campuses
+7000002H,330127,Jacobi Medical Center,includes North Central Bronx
+7000006H,330059,Montefiore Medical Center,Moses + Weiler + Wakefield
+7000008H,330080,Lincoln Medical Center,
+7000014H,330399,St Barnabas Hospital (SBH),
+7001002H,330233,Brookdale Hospital Medical Center,includes Interfaith + Kingsbrook (One Brooklyn Health)
+7001003H,330056,Brooklyn Hospital Center,
+7001008H,330019,Maimonides Midwood Community Hospital,
+7001009H,330196,South Brooklyn Health,
+7001016H,330202,Kings County Hospital Center,
+7001020H,330194,Maimonides Medical Center,
+7001024H,330395,St John's Episcopal Hospital,
+7001035H,330221,Wyckoff Heights Medical Center,
+7001037H,330350,SUNY Downstate University Hospital,
+7001045H,330396,Woodhull Medical Center,
+7002001H,330204,Bellevue Hospital Center,
+7002009H,330240,Harlem Hospital Center,
+7002012H,330270,Hospital for Special Surgery,
+7002017H,330119,Lenox Hill Hospital,
+7002020H,330154,Memorial Sloan Kettering,cancer hospital; no CMS star
+7002021H,330199,Metropolitan Hospital Center,
+7002024H,330024,Mount Sinai Hospital,includes Mount Sinai Queens
+7002026H,330100,NY Eye and Ear Infirmary,no CMS star
+7002032H,330046,Mount Sinai West,includes Morningside
+7002053H,330214,NYU Langone Hospitals,includes NYU Brooklyn + Orthopedic
+7002054H,330101,NewYork-Presbyterian Hospital,Weill Cornell + Columbia + Allen + Lower Manhattan + Brooklyn Methodist
+7003000H,330128,Elmhurst Hospital Center,
+7003001H,330193,Flushing Hospital Medical Center,
+7003003H,330014,Jamaica Hospital Medical Center,
+7003004H,330195,Long Island Jewish Medical Center,includes LIJ Forest Hills
+7003007H,330231,Queens Hospital Center,
+7003010H,330055,NewYork-Presbyterian/Queens,
+7004003H,330160,Staten Island University Hospital,North + Prince's Bay
+7004010H,330028,Richmond University Medical Center,
+7002002H,330169,Mount Sinai Beth Israel,includes Mount Sinai Brooklyn

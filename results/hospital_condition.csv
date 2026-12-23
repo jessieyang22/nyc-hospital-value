@@ -1,0 +1,134 @@
+condition,ccn,hospital,discharges_2021,cost_index,charge_index,COMP_HIP_KNEE,MORT_30_COPD,MORT_30_HF,MORT_30_PN,READM_30_COPD,READM_30_HF,READM_30_HIP_KNEE,READM_30_PN
+joint_replacement,330009,BronxCare Hospital Center,245,1.636,0.45,4.4,,,,,,6.1,
+joint_replacement,330014,Jamaica Hospital Medical Center,84,0.638,0.389,4.3,,,,,,5.1,
+joint_replacement,330019,Maimonides Midwood Community Hospital,20,2.123,0.387,,,,,,,,
+joint_replacement,330024,Mount Sinai Hospital,726,0.61,0.631,2.7,,,,,,4.2,
+joint_replacement,330028,Richmond University Medical Center,64,0.633,0.497,5.2,,,,,,7.5,
+joint_replacement,330046,Mount Sinai West,973,0.57,0.707,3.1,,,,,,5.6,
+joint_replacement,330055,NewYork-Presbyterian/Queens,785,0.909,0.662,2.0,,,,,,3.5,
+joint_replacement,330056,Brooklyn Hospital Center,204,0.937,0.886,4.6,,,,,,5.6,
+joint_replacement,330059,Montefiore Medical Center,1438,1.103,1.299,2.8,,,,,,5.2,
+joint_replacement,330080,Lincoln Medical Center,70,1.423,0.721,3.8,,,,,,6.1,
+joint_replacement,330101,NewYork-Presbyterian Hospital,756,0.996,0.87,4.0,,,,,,5.5,
+joint_replacement,330119,Lenox Hill Hospital,677,0.62,0.863,2.8,,,,,,5.4,
+joint_replacement,330127,Jacobi Medical Center,53,1.484,0.812,3.5,,,,,,5.2,
+joint_replacement,330128,Elmhurst Hospital Center,42,1.251,0.874,3.6,,,,,,5.3,
+joint_replacement,330154,Memorial Sloan Kettering,27,1.359,1.089,,,,,,,,
+joint_replacement,330160,Staten Island University Hospital,508,0.602,0.545,3.1,,,,,,4.9,
+joint_replacement,330169,Mount Sinai Beth Israel,20,0.836,1.193,4.9,,,,,,5.7,
+joint_replacement,330193,Flushing Hospital Medical Center,136,0.97,0.377,3.7,,,,,,5.1,
+joint_replacement,330194,Maimonides Medical Center,239,1.054,1.073,4.0,,,,,,5.0,
+joint_replacement,330195,Long Island Jewish Medical Center,394,0.499,0.743,2.7,,,,,,4.6,
+joint_replacement,330196,South Brooklyn Health,52,1.362,0.956,,,,,,,,
+joint_replacement,330199,Metropolitan Hospital Center,86,1.214,0.435,4.4,,,,,,6.3,
+joint_replacement,330202,Kings County Hospital Center,100,2.001,0.897,3.7,,,,,,5.2,
+joint_replacement,330204,Bellevue Hospital Center,86,1.091,0.613,3.9,,,,,,5.4,
+joint_replacement,330214,NYU Langone Hospitals,1852,1.087,2.004,2.8,,,,,,3.7,
+joint_replacement,330221,Wyckoff Heights Medical Center,47,0.923,0.762,3.6,,,,,,5.2,
+joint_replacement,330231,Queens Hospital Center,14,1.238,0.897,,,,,,,,
+joint_replacement,330233,Brookdale Hospital Medical Center,69,1.277,0.492,4.6,,,,,,5.6,
+joint_replacement,330240,Harlem Hospital Center,1,3.524,1.519,,,,,,,,
+joint_replacement,330270,Hospital for Special Surgery,6900,1.102,0.944,2.9,,,,,,3.8,
+joint_replacement,330350,SUNY Downstate University Hospital,156,1.332,0.686,3.1,,,,,,5.4,
+joint_replacement,330395,St John's Episcopal Hospital,4,1.331,1.289,6.5,,,,,,6.7,
+joint_replacement,330396,Woodhull Medical Center,56,1.361,0.646,4.8,,,,,,5.5,
+joint_replacement,330399,St Barnabas Hospital (SBH),46,0.928,0.785,,,,,,,,
+heart_failure,330009,BronxCare Hospital Center,801,1.47,0.364,,,8.3,,,27.5,,
+heart_failure,330014,Jamaica Hospital Medical Center,562,0.447,0.303,,,11.3,,,23.6,,
+heart_failure,330019,Maimonides Midwood Community Hospital,237,0.802,0.486,,,9.2,,,25.0,,
+heart_failure,330024,Mount Sinai Hospital,1220,0.863,1.116,,,6.9,,,20.9,,
+heart_failure,330028,Richmond University Medical Center,223,0.675,0.683,,,8.1,,,23.7,,
+heart_failure,330046,Mount Sinai West,870,0.821,1.163,,,6.1,,,22.0,,
+heart_failure,330055,NewYork-Presbyterian/Queens,761,0.637,0.838,,,6.9,,,19.2,,
+heart_failure,330056,Brooklyn Hospital Center,284,0.682,1.263,,,10.4,,,25.7,,
+heart_failure,330059,Montefiore Medical Center,2224,0.86,1.564,,,5.2,,,21.8,,
+heart_failure,330080,Lincoln Medical Center,687,1.038,0.517,,,8.5,,,24.5,,
+heart_failure,330101,NewYork-Presbyterian Hospital,2935,1.268,1.347,,,6.9,,,20.4,,
+heart_failure,330119,Lenox Hill Hospital,478,0.911,1.347,,,8.7,,,20.1,,
+heart_failure,330127,Jacobi Medical Center,563,1.541,0.826,,,7.4,,,23.6,,
+heart_failure,330128,Elmhurst Hospital Center,369,1.165,0.797,,,8.6,,,22.5,,
+heart_failure,330154,Memorial Sloan Kettering,106,1.227,1.066,,,,,,,,
+heart_failure,330160,Staten Island University Hospital,1091,0.705,0.925,,,9.3,,,20.9,,
+heart_failure,330169,Mount Sinai Beth Israel,863,0.728,1.187,,,8.4,,,22.9,,
+heart_failure,330193,Flushing Hospital Medical Center,201,0.747,0.339,,,9.2,,,21.5,,
+heart_failure,330194,Maimonides Medical Center,857,0.884,1.08,,,6.2,,,23.1,,
+heart_failure,330195,Long Island Jewish Medical Center,1205,0.74,1.278,,,8.4,,,20.4,,
+heart_failure,330196,South Brooklyn Health,454,1.252,0.871,,,9.0,,,22.5,,
+heart_failure,330199,Metropolitan Hospital Center,127,1.875,0.661,,,10.4,,,23.1,,
+heart_failure,330202,Kings County Hospital Center,712,1.737,0.765,,,10.2,,,21.6,,
+heart_failure,330204,Bellevue Hospital Center,530,1.63,0.901,,,8.8,,,22.3,,
+heart_failure,330214,NYU Langone Hospitals,1390,1.162,1.157,,,5.2,,,18.7,,
+heart_failure,330221,Wyckoff Heights Medical Center,405,0.559,0.472,,,9.6,,,24.3,,
+heart_failure,330231,Queens Hospital Center,541,0.94,0.669,,,9.7,,,22.4,,
+heart_failure,330233,Brookdale Hospital Medical Center,822,0.718,0.504,,,13.2,,,25.0,,
+heart_failure,330240,Harlem Hospital Center,293,1.558,0.646,,,10.0,,,25.8,,
+heart_failure,330350,SUNY Downstate University Hospital,306,1.241,0.561,,,10.1,,,23.0,,
+heart_failure,330395,St John's Episcopal Hospital,168,0.594,0.711,,,9.6,,,23.3,,
+heart_failure,330396,Woodhull Medical Center,390,1.569,0.732,,,8.8,,,22.9,,
+heart_failure,330399,St Barnabas Hospital (SBH),375,0.492,0.484,,,11.1,,,27.6,,
+pneumonia,330009,BronxCare Hospital Center,280,1.56,0.403,,,,12.0,,,,19.8
+pneumonia,330014,Jamaica Hospital Medical Center,131,0.693,0.46,,,,16.4,,,,17.9
+pneumonia,330019,Maimonides Midwood Community Hospital,44,1.298,0.809,,,,14.4,,,,17.4
+pneumonia,330024,Mount Sinai Hospital,245,0.828,1.019,,,,12.4,,,,19.6
+pneumonia,330028,Richmond University Medical Center,65,0.866,0.793,,,,14.2,,,,20.3
+pneumonia,330046,Mount Sinai West,159,0.77,1.131,,,,11.7,,,,19.5
+pneumonia,330055,NewYork-Presbyterian/Queens,166,0.662,0.898,,,,12.8,,,,16.8
+pneumonia,330056,Brooklyn Hospital Center,110,0.678,1.364,,,,16.3,,,,20.2
+pneumonia,330059,Montefiore Medical Center,520,0.751,1.455,,,,9.2,,,,18.7
+pneumonia,330080,Lincoln Medical Center,230,1.176,0.609,,,,13.9,,,,19.6
+pneumonia,330101,NewYork-Presbyterian Hospital,923,1.146,1.37,,,,10.9,,,,16.4
+pneumonia,330119,Lenox Hill Hospital,52,0.646,1.06,,,,13.5,,,,19.2
+pneumonia,330127,Jacobi Medical Center,184,1.374,0.768,,,,16.0,,,,19.3
+pneumonia,330128,Elmhurst Hospital Center,108,1.333,0.954,,,,13.8,,,,18.0
+pneumonia,330154,Memorial Sloan Kettering,283,1.266,1.13,,,,,,,,
+pneumonia,330160,Staten Island University Hospital,179,0.637,0.784,,,,14.3,,,,17.9
+pneumonia,330169,Mount Sinai Beth Israel,132,0.624,1.185,,,,11.3,,,,18.7
+pneumonia,330193,Flushing Hospital Medical Center,85,0.892,0.414,,,,16.4,,,,18.7
+pneumonia,330194,Maimonides Medical Center,162,0.593,0.699,,,,11.4,,,,19.5
+pneumonia,330195,Long Island Jewish Medical Center,319,0.63,1.211,,,,12.3,,,,17.7
+pneumonia,330196,South Brooklyn Health,93,1.345,0.97,,,,15.2,,,,21.4
+pneumonia,330199,Metropolitan Hospital Center,61,1.544,0.567,,,,12.3,,,,19.1
+pneumonia,330202,Kings County Hospital Center,102,1.857,0.844,,,,14.3,,,,19.3
+pneumonia,330204,Bellevue Hospital Center,113,1.459,0.843,,,,10.8,,,,18.4
+pneumonia,330214,NYU Langone Hospitals,501,1.066,1.186,,,,8.0,,,,16.4
+pneumonia,330221,Wyckoff Heights Medical Center,199,0.503,0.497,,,,16.9,,,,19.1
+pneumonia,330231,Queens Hospital Center,103,1.23,0.905,,,,13.7,,,,18.5
+pneumonia,330233,Brookdale Hospital Medical Center,330,0.85,0.696,,,,19.6,,,,17.8
+pneumonia,330240,Harlem Hospital Center,122,1.825,0.787,,,,11.7,,,,20.1
+pneumonia,330350,SUNY Downstate University Hospital,49,1.47,0.677,,,,16.0,,,,18.6
+pneumonia,330395,St John's Episcopal Hospital,85,0.715,0.877,,,,25.8,,,,20.3
+pneumonia,330396,Woodhull Medical Center,41,1.762,0.858,,,,18.0,,,,17.9
+pneumonia,330399,St Barnabas Hospital (SBH),162,0.424,0.482,,,,15.9,,,,19.1
+copd,330009,BronxCare Hospital Center,424,1.535,0.392,,,,,22.5,,,
+copd,330014,Jamaica Hospital Medical Center,138,0.495,0.414,,8.5,,,22.4,,,
+copd,330019,Maimonides Midwood Community Hospital,85,1.18,0.753,,7.6,,,21.2,,,
+copd,330024,Mount Sinai Hospital,262,0.749,0.978,,7.6,,,20.2,,,
+copd,330028,Richmond University Medical Center,120,0.544,0.623,,9.3,,,21.2,,,
+copd,330046,Mount Sinai West,288,0.749,1.136,,7.5,,,21.5,,,
+copd,330055,NewYork-Presbyterian/Queens,241,0.729,1.073,,6.1,,,20.3,,,
+copd,330056,Brooklyn Hospital Center,128,0.658,1.323,,8.1,,,21.9,,,
+copd,330059,Montefiore Medical Center,727,0.695,1.415,,7.0,,,22.3,,,
+copd,330080,Lincoln Medical Center,407,1.073,0.58,,,,,21.6,,,
+copd,330101,NewYork-Presbyterian Hospital,768,1.134,1.476,,5.7,,,20.6,,,
+copd,330119,Lenox Hill Hospital,131,0.73,1.226,,7.8,,,20.5,,,
+copd,330127,Jacobi Medical Center,257,1.233,0.712,,7.0,,,21.6,,,
+copd,330128,Elmhurst Hospital Center,138,1.206,0.894,,8.6,,,20.6,,,
+copd,330154,Memorial Sloan Kettering,28,1.219,1.122,,,,,,,,
+copd,330160,Staten Island University Hospital,340,0.643,0.907,,8.8,,,23.3,,,
+copd,330169,Mount Sinai Beth Israel,215,0.707,1.216,,9.3,,,22.3,,,
+copd,330193,Flushing Hospital Medical Center,49,0.743,0.377,,9.5,,,19.8,,,
+copd,330194,Maimonides Medical Center,115,0.611,0.9,,7.2,,,20.5,,,
+copd,330195,Long Island Jewish Medical Center,288,0.731,1.572,,6.6,,,21.1,,,
+copd,330196,South Brooklyn Health,157,1.217,0.921,,7.5,,,19.3,,,
+copd,330199,Metropolitan Hospital Center,88,2.321,0.891,,,,,19.7,,,
+copd,330202,Kings County Hospital Center,183,1.829,0.873,,9.1,,,20.9,,,
+copd,330204,Bellevue Hospital Center,172,1.393,0.827,,7.3,,,19.9,,,
+copd,330214,NYU Langone Hospitals,397,1.176,1.381,,5.2,,,19.7,,,
+copd,330221,Wyckoff Heights Medical Center,168,0.699,0.713,,7.9,,,20.9,,,
+copd,330231,Queens Hospital Center,174,1.199,0.927,,7.8,,,21.3,,,
+copd,330233,Brookdale Hospital Medical Center,328,0.696,0.556,,9.7,,,22.8,,,
+copd,330240,Harlem Hospital Center,152,1.931,0.87,,8.0,,,20.8,,,
+copd,330350,SUNY Downstate University Hospital,87,1.024,0.503,,,,,21.5,,,
+copd,330395,St John's Episcopal Hospital,94,0.747,1.056,,9.8,,,22.5,,,
+copd,330396,Woodhull Medical Center,92,1.995,1.016,,,,,22.5,,,
+copd,330399,St Barnabas Hospital (SBH),164,0.404,0.489,,,,,21.2,,,

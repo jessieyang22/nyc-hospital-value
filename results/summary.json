@@ -1,0 +1,164 @@
+{
+  "data_year_cost": 2021,
+  "min_discharges": 25,
+  "hospitals_mapped": 35,
+  "unmapped_campuses": {
+    "Calvary Hospital Inc": 2667,
+    "Henry J. Carter Specialty Hospital": 565
+  },
+  "conditions": {
+    "joint_replacement": {
+      "label": "Elective hip/knee replacement",
+      "apr_drg": [
+        "324",
+        "326"
+      ],
+      "measures": {
+        "COMP_HIP_KNEE": {
+          "hospitals": 26,
+          "spearman_cost_vs_outcome": 0.356,
+          "perm_p": 0.072,
+          "spearman_charge_vs_outcome": -0.37,
+          "top_half_outcome_hospitals": 13,
+          "top_half_median_cost_index": 1.102,
+          "cost_gap_pct": 2.1,
+          "window": "04/01/2023-03/31/2025"
+        },
+        "READM_30_HIP_KNEE": {
+          "hospitals": 26,
+          "spearman_cost_vs_outcome": 0.315,
+          "perm_p": 0.1212,
+          "spearman_charge_vs_outcome": -0.304,
+          "top_half_outcome_hospitals": 13,
+          "top_half_median_cost_index": 1.102,
+          "cost_gap_pct": 2.1,
+          "window": "07/01/2023-06/30/2025"
+        }
+      },
+      "hospitals_with_volume": 29,
+      "cost_index_min": 0.499,
+      "cost_index_max": 2.001,
+      "cost_index_max_over_min": 4.01,
+      "discharges": 16871
+    },
+    "heart_failure": {
+      "label": "Heart failure",
+      "apr_drg": [
+        "194"
+      ],
+      "measures": {
+        "MORT_30_HF": {
+          "hospitals": 32,
+          "spearman_cost_vs_outcome": -0.133,
+          "perm_p": 0.4651,
+          "spearman_charge_vs_outcome": -0.583,
+          "top_half_outcome_hospitals": 17,
+          "top_half_median_cost_index": 0.884,
+          "cost_gap_pct": 18.9,
+          "window": "07/01/2022-06/30/2025"
+        },
+        "READM_30_HF": {
+          "hospitals": 32,
+          "spearman_cost_vs_outcome": -0.136,
+          "perm_p": 0.4591,
+          "spearman_charge_vs_outcome": -0.623,
+          "top_half_outcome_hospitals": 17,
+          "top_half_median_cost_index": 0.863,
+          "cost_gap_pct": 20.0,
+          "window": "07/01/2023-06/30/2025"
+        }
+      },
+      "hospitals_with_volume": 33,
+      "cost_index_min": 0.447,
+      "cost_index_max": 1.875,
+      "cost_index_max_over_min": 4.2,
+      "discharges": 23050
+    },
+    "pneumonia": {
+      "label": "Pneumonia",
+      "apr_drg": [
+        "139"
+      ],
+      "measures": {
+        "MORT_30_PN": {
+          "hospitals": 32,
+          "spearman_cost_vs_outcome": -0.029,
+          "perm_p": 0.8728,
+          "spearman_charge_vs_outcome": -0.445,
+          "top_half_outcome_hospitals": 16,
+          "top_half_median_cost_index": 1.066,
+          "cost_gap_pct": 10.8,
+          "window": "07/01/2022-06/30/2025"
+        },
+        "READM_30_PN": {
+          "hospitals": 32,
+          "spearman_cost_vs_outcome": 0.082,
+          "perm_p": 0.6583,
+          "spearman_charge_vs_outcome": -0.133,
+          "top_half_outcome_hospitals": 16,
+          "top_half_median_cost_index": 1.066,
+          "cost_gap_pct": 10.8,
+          "window": "07/01/2023-06/30/2025"
+        }
+      },
+      "hospitals_with_volume": 33,
+      "cost_index_min": 0.424,
+      "cost_index_max": 1.857,
+      "cost_index_max_over_min": 4.37,
+      "discharges": 6338
+    },
+    "copd": {
+      "label": "COPD",
+      "apr_drg": [
+        "140"
+      ],
+      "measures": {
+        "MORT_30_COPD": {
+          "hospitals": 26,
+          "spearman_cost_vs_outcome": -0.222,
+          "perm_p": 0.2777,
+          "spearman_charge_vs_outcome": -0.501,
+          "top_half_outcome_hospitals": 14,
+          "top_half_median_cost_index": 0.749,
+          "cost_gap_pct": 23.5,
+          "window": "07/01/2022-06/30/2025"
+        },
+        "READM_30_COPD": {
+          "hospitals": 32,
+          "spearman_cost_vs_outcome": -0.268,
+          "perm_p": 0.1376,
+          "spearman_charge_vs_outcome": -0.127,
+          "top_half_outcome_hospitals": 18,
+          "top_half_median_cost_index": 1.134,
+          "cost_gap_pct": 10.1,
+          "window": "07/01/2023-06/30/2025"
+        }
+      },
+      "hospitals_with_volume": 33,
+      "cost_index_min": 0.404,
+      "cost_index_max": 2.321,
+      "cost_index_max_over_min": 5.74,
+      "discharges": 7405
+    }
+  },
+  "overall": {
+    "hospitals": 33,
+    "spearman_cost_vs_star": 0.025,
+    "perm_p": 0.891,
+    "spearman_charge_vs_star": 0.714,
+    "median_cost_index_by_star": {
+      "1": 0.795,
+      "2": 1.164,
+      "3": 0.763,
+      "4": 0.844,
+      "5": 1.059
+    },
+    "hospitals_by_star": {
+      "1": 9,
+      "2": 12,
+      "3": 4,
+      "4": 3,
+      "5": 5
+    }
+  }
+}
